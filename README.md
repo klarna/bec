@@ -31,7 +31,7 @@ _BEC_ requires BitBucket Server 5.5 or superior.
 
 ## Quickstart
 
-To build `bec`, you need Erlang/OTP 21+ and rebar3 installed on your machine.
+To build `bec`, you need Erlang/OTP 23+ and rebar3 installed on your machine.
 
 ```
 git clone git@github.com:klarna-incubator/bec.git
@@ -203,8 +203,8 @@ hooks:
 
 ## Known Limitations
 
-* Basic HTTP Authentication is the only authentication mechanism
-  currently supported
+* Basic HTTP Authentication and token-based authentication are the only
+  authentication mechanisms currently supported
 * The BitBucket Paged API is not supported, yet
 
 ## Running tests against Bitbucket

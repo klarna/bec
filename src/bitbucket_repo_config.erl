@@ -95,7 +95,7 @@ do_verify(Options, Config) ->
     {_, undefined} -> {error, missing_repo};
     {_, _}         ->
       NewConfig = remove_global_config(Config),
-      %% Project key must be upper-case, or some pluging
+      %% Project key must be upper-case, or some plugins
       %% (e.g. Workzone) may get confused.
       do_verify(binary_to_upper(Project), Repo, NewConfig, Enforce,
                 AbortOnError)
