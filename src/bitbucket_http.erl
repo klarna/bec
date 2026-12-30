@@ -104,7 +104,7 @@ do_http_request(Method, Request, RetryState) ->
     {error, {retry, E}} ->
       case should_retry(RetryState) of
         {error, max_retries_exceeded} ->
-          ?LOG_ERROR("Request was rate-limited and max retries was exceeded."),
+          ?LOG_ERROR("Request was rate-limited and max retries were exceeded."),
           {error, E};
         {ok, RetryState0} ->
           ?LOG_WARNING("Request was rate-limited, retrying...", []),

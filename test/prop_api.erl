@@ -1,5 +1,5 @@
 %%==============================================================================
-%% PropEr tests for the the `bitbucket_api` module
+%% PropEr tests for the `bitbucket_api` module
 %%==============================================================================
 -module(prop_api).
 
@@ -206,8 +206,8 @@ get_hook_settings_args(#{hooks := []}) ->
 get_hook_settings_args(S) ->
   ?LET( {Hook, _}
       , case maps:get(configured_hooks, S) of
-          %% Due to some semantic incompatibilies between EQC and
-          %% PropEr, The _args function gets executed despite of the
+          %% Due to some semantic incompatibilities between EQC and
+          %% PropEr, the _args function gets executed despite the
           %% failing precondition. We therefore need to ensure that
           %% the generator does not fail.
           [] -> {<<"dummy">>, #{}};
